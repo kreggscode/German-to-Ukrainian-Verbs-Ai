@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">German-Ukrainian Verbs AI</string>
+    <string name="home">Home</string>
+    <string name="german_verbs">German</string>
+    <string name="ukrainian_verbs">Ukrainian</string>
+    <string name="scanner">Scanner</string>
+    <string name="chat">Chat</string>
+</resources>
